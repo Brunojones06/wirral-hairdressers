@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+build/node_modules/
+
+# Local tooling / editor
+.claude/
+.DS_Store
+*.log
+
+# Screenshots / scratch
+*.png

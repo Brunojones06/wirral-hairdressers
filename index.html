@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wirral Hairdressers | Precision &amp; Tranquility</title>
+<meta content="Bespoke hair styling, tonal glossing, extensions and holistic scalp therapy at Wirral Hairdressers, West Kirby. Book your consultation online or by phone." name="description"/>
+<meta content="Wirral Hairdressers, luxury hair salon, West Kirby, hair extensions, hair styling, scalp therapy, bespoke hair color" name="keywords"/>
+<link href="https://wirralhairdressers.co.uk/" rel="canonical"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#261a1a" name="theme-color"/>
+<meta content="Wirral Hairdressers" name="author"/>
+<meta content="en_GB" name="language"/>
+<!-- Local SEO geo tags -->
+<meta content="GB-WRL" name="geo.region"/>
+<meta content="West Kirby, Wirral" name="geo.placename"/>
+<meta content="53.3729;-3.1839" name="geo.position"/>
+<meta content="53.3729, -3.1839" name="ICBM"/>
+<!-- Open Graph / social sharing -->
+<meta content="website" property="og:type"/>
+<meta content="Wirral Hairdressers | Precision &amp; Tranquility" property="og:title"/>
+<meta content="Bespoke hair styling, tonal glossing, extensions and holistic scalp therapy in West Kirby, Wirral. Book online or by phone." property="og:description"/>
+<meta content="https://wirralhairdressers.co.uk/" property="og:url"/>
+<meta content="Wirral Hairdressers" property="og:site_name"/>
+<meta content="en_GB" property="og:locale"/>
+<meta content="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=1200&amp;q=80&amp;auto=format&amp;fit=crop" property="og:image"/>
+<meta content="Editorial portrait of a client with precision-styled hair at Wirral Hairdressers" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Wirral Hairdressers | Precision &amp; Tranquility" name="twitter:title"/>
+<meta content="Bespoke hair styling, colour, extensions and scalp therapy in West Kirby, Wirral." name="twitter:description"/>
+<meta content="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=1200&amp;q=80&amp;auto=format&amp;fit=crop" name="twitter:image"/>
+<!-- Favicon (inline SVG, no extra request) -->
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23261a1a'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23f2ede8' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
+<!-- Resource hints -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://images.unsplash.com" rel="preconnect"/>
+<link as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=1000&amp;q=80&amp;auto=format&amp;fit=crop" rel="preload"/>
+<!-- Precompiled Tailwind (replaces the render-blocking Play CDN) -->
+<link href="styles.css" rel="stylesheet"/>
+<!-- Text fonts: render with swap fallback so headings paint immediately -->
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<!-- Icon font: loaded async so it never blocks first paint -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" media="print" onload="this.media='all'" rel="stylesheet"/>
+<noscript><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/></noscript>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        html {
+            scroll-padding-top: 96px;
+        }
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .text-vertical {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+        /* Skip link */
+        .skip-link {
+            position: absolute;
+            left: 50%;
+            transform: translate(-50%, -150%);
+            background: #261a1a;
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 4px;
+            z-index: 100;
+            transition: transform 0.2s ease;
+        }
+        .skip-link:focus {
+            transform: translate(-50%, 16px);
+        }
+        /* Visible focus rings everywhere, including inside dark panels */
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        select:focus-visible,
+        textarea:focus-visible {
+            outline: 2px solid #735a3a;
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+        /* Mobile nav drawer */
+        #mobile-nav {
+            transform: translateX(100%);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        #mobile-nav.open {
+            transform: translateX(0);
+        }
+        #mobile-nav-overlay {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        #mobile-nav-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        body.nav-open,
+        body.modal-open {
+            overflow: hidden;
+        }
+        /* Booking modal */
+        #booking-modal-backdrop {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease;
+        }
+        #booking-modal-backdrop.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        #booking-modal {
+            opacity: 0;
+            transform: translateY(16px) scale(0.98);
+            transition: opacity 0.25s ease, transform 0.25s ease;
+        }
+        #booking-modal-backdrop.open #booking-modal {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        .field-error {
+            display: none;
+        }
+        .field-invalid .field-error {
+            display: block;
+        }
+        .field-invalid input,
+        .field-invalid select,
+        .field-invalid textarea {
+            border-color: #ba1a1a;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            .reveal-up,
+            #mobile-nav,
+            #mobile-nav-overlay,
+            #booking-modal,
+            #booking-modal-backdrop,
+            * {
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+            }
+        }
+    </style>
+<!-- Structured data: HairSalon (local business) + services + reviews -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "@id": "https://wirralhairdressers.co.uk/#salon",
+  "name": "Wirral Hairdressers",
+  "description": "Bespoke hair styling, tonal glossing, extensions and holistic scalp therapy in West Kirby, Wirral.",
+  "url": "https://wirralhairdressers.co.uk/",
+  "telephone": "+441511234567",
+  "email": "hello@wirralhairdressers.co.uk",
+  "image": "https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=1200&q=80&auto=format&fit=crop",
+  "priceRange": "££",
+  "currenciesAccepted": "GBP",
+  "paymentAccepted": "Cash, Credit Card",
+  "foundingDate": "2024",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "24 Grange Road, West Kirby",
+    "addressLocality": "Wirral",
+    "addressRegion": "Merseyside",
+    "postalCode": "CH48 4EF",
+    "addressCountry": "GB"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 53.3729,
+    "longitude": -3.1839
+  },
+  "areaServed": [
+    { "@type": "Place", "name": "West Kirby" },
+    { "@type": "Place", "name": "Wirral" },
+    { "@type": "Place", "name": "Merseyside" }
+  ],
+  "sameAs": [
+    "https://instagram.com/wirralhairdressers"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "4",
+    "bestRating": "5"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Eleanor Vance" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "The most relaxing experience I've had in a salon. The attention to detail is unmatched."
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Julian Thorne" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "A true sanctuary. My hair has never looked or felt better."
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Signature Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Precision Cut & Finish" }, "price": "85", "priceCurrency": "GBP" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kids Cut" }, "price": "35", "priceCurrency": "GBP" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blow Dry & Style" }, "price": "40", "priceCurrency": "GBP" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tonal Glossing" }, "price": "120", "priceCurrency": "GBP", "priceSpecification": { "@type": "PriceSpecification", "minPrice": "120", "priceCurrency": "GBP" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Balayage" }, "price": "160", "priceCurrency": "GBP" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Root Touch-Up" }, "price": "70", "priceCurrency": "GBP" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tape-In Extensions" }, "price": "350", "priceCurrency": "GBP" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tranquility Scalp Therapy" }, "price": "65", "priceCurrency": "GBP" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Deep Conditioning Ritual" }, "price": "30", "priceCurrency": "GBP" }
+    ]
+  }
+}
+</script>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary/30">
+<a class="skip-link font-label-md text-label-md uppercase tracking-widest" href="#main-content">Skip to content</a>
+
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-40 bg-transparent flex justify-between items-center px-6 md:px-12 h-20 transition-all duration-500" id="top-app-bar">
+<div class="flex items-center gap-6">
+<button aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu" class="text-primary hover:opacity-70 transition-opacity p-2 -ml-2 rounded-full" id="mobile-menu-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined">menu</span>
+</button>
+<nav aria-label="Primary" class="hidden md:flex items-center gap-8 font-label-sm text-label-sm uppercase tracking-widest text-primary/70">
+<a class="hover:text-primary transition-colors" href="#services">Services</a>
+<a class="hover:text-primary transition-colors" href="#gallery">Gallery</a>
+<a class="hover:text-primary transition-colors" href="#reviews">Reviews</a>
+</nav>
+</div>
+<a class="font-headline-sm text-xl tracking-[0.15em] uppercase text-primary hover:opacity-80 transition-opacity" href="#top">
+            Wirral Hairdressers
+        </a>
+<div class="flex items-center gap-3 md:gap-5">
+<a aria-label="Call Wirral Hairdressers on 0151 123 4567" class="hidden sm:flex text-primary hover:opacity-70 transition-opacity p-2 rounded-full" href="tel:+441511234567">
+<span aria-hidden="true" class="material-symbols-outlined">call</span>
+</a>
+<button class="border border-primary px-5 py-2.5 font-label-md text-label-md uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300 rounded-full" data-open-booking="" type="button">
+                Book Now
+            </button>
+</div>
+</header>
+
+<!-- Mobile nav overlay + drawer -->
+<div class="fixed inset-0 bg-primary/40 z-40" id="mobile-nav-overlay"></div>
+<nav aria-label="Mobile" class="fixed top-0 right-0 h-full w-[85%] max-w-sm bg-surface-bright z-50 shadow-2xl flex flex-col px-8 py-8" id="mobile-nav">
+<div class="flex justify-between items-center mb-12">
+<span class="font-headline-sm text-lg tracking-[0.1em] uppercase text-primary">Menu</span>
+<button aria-label="Close menu" class="text-primary p-2 -mr-2 rounded-full" id="mobile-menu-close" type="button">
+<span aria-hidden="true" class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-1 font-headline-sm text-primary">
+<a class="py-4 border-b border-primary/10 mobile-nav-link" href="#services">Services</a>
+<a class="py-4 border-b border-primary/10 mobile-nav-link" href="#gallery">Gallery</a>
+<a class="py-4 border-b border-primary/10 mobile-nav-link" href="#reviews">Reviews</a>
+<a class="py-4 border-b border-primary/10 mobile-nav-link" href="#booking">Booking &amp; Contact</a>
+</div>
+<div class="mt-auto flex flex-col gap-4">
+<button class="w-full border border-primary px-6 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300" data-open-booking="" type="button">
+                Book Now
+            </button>
+<a class="w-full text-center border border-primary/30 px-6 py-4 font-label-md text-label-md uppercase tracking-widest text-primary flex items-center justify-center gap-2" href="tel:+441511234567">
+<span aria-hidden="true" class="material-symbols-outlined text-base">call</span> 0151 123 4567
+            </a>
+<a class="text-center font-label-sm uppercase tracking-widest text-secondary" href="https://instagram.com" rel="noopener noreferrer" target="_blank">@wirralhairdressers</a>
+</div>
+</nav>
+
+<main id="main-content">
+<!-- Editorial Hero Section -->
+<section class="relative min-h-screen flex items-center bg-[#f2ede8] overflow-hidden pt-20" id="top">
+<!-- Decorative Large Text Background -->
+<div aria-hidden="true" class="absolute -left-12 top-1/2 -translate-y-1/2 opacity-[0.03] select-none pointer-events-none hidden lg:block">
+<span class="text-[20vw] font-display-lg leading-none text-primary uppercase text-vertical">LUXURY</span>
+</div>
+<div class="container mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Asymmetric Image Placement -->
+<div class="lg:col-span-6 relative reveal-up">
+<div class="aspect-[4/5] overflow-hidden rounded-sm shadow-2xl relative z-10">
+<img width="800" height="1000" alt="Editorial close-up portrait of a client with voluminous, precision-styled curly hair" class="w-full h-full object-cover" fetchpriority="high" src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=1000&q=80&auto=format&fit=crop"/>
+</div>
+<!-- Overlapping Decorative Element -->
+<div aria-hidden="true" class="absolute -right-8 -bottom-8 w-48 h-48 bg-primary/5 -z-0 hidden md:block"></div>
+</div>
+<!-- Editorial Content -->
+<div class="lg:col-span-6 lg:pl-12 reveal-up" style="transition-delay: 200ms;">
+<div class="max-w-xl">
+<span class="font-label-md text-label-md uppercase tracking-[0.3em] text-secondary mb-6 block">Est. 2024 &middot; West Kirby, Wirral</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-6xl text-primary leading-[1.1] mb-8">
+                            EXPERIENCE <br/>
+<span class="italic font-light opacity-80">The Art of Hair</span>
+</h1>
+<p class="font-body-lg text-on-surface-variant mb-12 max-w-md leading-relaxed border-l border-primary/20 pl-6 italic">
+                            Precision &amp; Tranquility. A curated sanctuary where bespoke craftsmanship meets contemporary elegance.
+                        </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="border border-primary px-10 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300" data-open-booking="" type="button">
+                                Book Consultation
+                            </button>
+<a class="px-10 py-4 font-label-md text-label-md uppercase tracking-widest text-primary/70 hover:text-primary transition-colors flex items-center gap-2 group justify-center" href="#gallery">
+                                The Collection
+                                <span aria-hidden="true" class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Gallery / Collection Grid -->
+<section class="py-24 md:py-32 bg-white" id="gallery">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="text-center mb-16 md:mb-20 reveal-up">
+<span class="font-label-md text-label-md uppercase tracking-[0.3em] text-secondary mb-4 block">The Collection</span>
+<h2 class="font-display-lg-mobile text-3xl md:text-5xl text-primary uppercase tracking-tight mb-4">Explore Our Craft</h2>
+<div aria-hidden="true" class="w-24 h-px bg-secondary mx-auto mb-4 opacity-30"></div>
+<p class="font-body-md text-on-surface-variant max-w-md mx-auto">A glimpse into the work we love most. Tap any card to jump straight to that service.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12">
+<!-- Collection 1 -->
+<a class="group reveal-up block" href="#service-extensions" style="transition-delay: 100ms;">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img width="600" height="800" alt="Model with hair styled using premium accessories and finishing products" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" decoding="async" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgnd2p26m5jjHf-kV6GQBIGtlmE60D7gyRT0y8sc9h_hH6qznVKmdiQSHOS6bkYXe4MfZuLpgw5Gahcmi7ERM762wg-y2xHZXWdf3zVFdkKqyC6XnPDKWqQ3zYnv0LWpC-mlcW8zWcWS2lVGElCYiy9licIwrcNDL-xaXCWM554MK4_dxA9CDZpLYlmaR5UnFLB8PlHT5APTHzrjTAQsVSZAIIrZSEpYmfjfDvZoGCDUy-TFedtRP1Dw"/>
+</div>
+<h3 class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2">Products + Accessories</h3>
+<div aria-hidden="true" class="w-0 group-hover:w-full h-px bg-primary/20 transition-all duration-500"></div>
+</a>
+<!-- Collection 2 -->
+<a class="group reveal-up block" href="#booking" style="transition-delay: 200ms;">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img width="600" height="800" alt="Client relaxing during a styling appointment in the salon chair" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" decoding="async" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSGQwl5byC07HYBDnYXAi9IFvlb88qN3B_4NtYyOKqsMVu-rsc2vcdXZcbKH-BbgTND6PncD1ihUuOxYblPzgLwNl6lIg11_x6x-U0MpNW7J18F52rVnb-8nfRb3eiVh1RPKjfKWfqBwj2oIsD1qzMpiR-s_BE5GNdYjb2Hi4fba6Y-o2hiSa5_hW4oQ5KxQRYmnnyQZQHUcXfCwV6kXJ_WKdARVsqi26y2DeHBKDnM02Y10lA8iKV8A"/>
+</div>
+<h3 class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2">Book Your Next Visit</h3>
+<div aria-hidden="true" class="w-0 group-hover:w-full h-px bg-primary/20 transition-all duration-500"></div>
+</a>
+<!-- Collection 3 -->
+<a class="group reveal-up block" href="#service-extensions" style="transition-delay: 300ms;">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img width="600" height="800" alt="Long, tape-in hair extensions blended into natural hair" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" decoding="async" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADZyVCjT9kdiAwdX5RroYQoJVLbctofr8FuOJ6BUZ-PZ84iYJauDMEyqExdK8RzCrkx9cH00EmPCxX1RYyrq1H5MkL98uY0e46nPgfKIStQdmbYNTRuPh00ZZm8PWsfDTypQgdBAEvZqatAJiIhbuA6Wz4TTGZHDyLyp_MopenQxVilqvvp_qmDr7f-MKz5j9icMKeCEiTctsVuxRN9sZQzUtcdjS4yaZ6FNHLzRg9DpPsNwWEhR3PYg"/>
+</div>
+<h3 class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2">Hair Extensions</h3>
+<div aria-hidden="true" class="w-0 group-hover:w-full h-px bg-primary/20 transition-all duration-500"></div>
+</a>
+</div>
+</div>
+</section>
+
+<!-- Split Screen Ethos/Promo Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 min-h-[600px]">
+<!-- Content Panel (Mocha/Brown Tones) -->
+<div class="bg-[#3c2f2f] text-white p-10 sm:p-12 md:p-24 flex flex-col justify-center reveal-up">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.4em] text-secondary-fixed-dim mb-8">Exclusive Opportunity</span>
+<h2 class="font-display-lg-mobile text-4xl md:text-5xl leading-tight mb-8">Our Seasonal <br/> <span class="italic font-light">Tonal Shift</span> Sale</h2>
+<div class="space-y-6 mb-12 font-body-md text-surface-variant/80 border-l border-white/10 pl-8">
+<p>25% OFF ALL TAPE-INS</p>
+<p>30% OFF ALL ACCESSORIES</p>
+<p class="text-xs uppercase tracking-widest opacity-50">Mention "TONAL SHIFT" when booking to apply your discount.</p>
+</div>
+<button class="self-start border border-white/30 px-12 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-white hover:text-primary transition-all duration-300" data-offer="Seasonal Tonal Shift Sale (25% off tape-ins / 30% off accessories)" data-open-booking="" type="button">
+                    Claim This Offer
+                </button>
+</div>
+<!-- Visual Panel -->
+<div class="relative bg-surface-container overflow-hidden reveal-up min-h-[320px]" style="transition-delay: 200ms;">
+<img width="800" height="600" alt="Interior of the salon with warm, minimal styling stations" class="w-full h-full object-cover absolute inset-0" decoding="async" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5e-t7kbT4bSHM-RZJmrHRRsRLXU-YGblWZq0EHy06pHp-VuWv2W_hxQnDXp2G7S_VppbcAACRySqZVNZ8PPdSE8fFNAR7yQFWuJH9KWUuMZfBP0-tzPL2saVu-01EjqY1oZ44NENoGA_COXATQq43XD8a9XWS_-z1Cv2toGfvAJ01Py1ikLRrZhhTG2AHCN3ow68MQl_5x7LplLQTFTPiw4XYubMEX8Mr_DK_WSM8oQ1DAIIheHJpPA"/>
+<div aria-hidden="true" class="absolute inset-0 bg-primary/10"></div>
+</div>
+</section>
+
+<!-- Signature Services -->
+<section class="py-24 md:py-32 bg-background" id="services">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-baseline border-b border-primary/10 pb-8 mb-12 reveal-up">
+<h2 class="font-display-lg-mobile text-4xl text-primary">Signature Services</h2>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mt-4 md:mt-0">Menu 2026</p>
+</div>
+
+<div class="reveal-up">
+<h3 class="font-label-md text-label-md uppercase tracking-widest text-secondary mb-4 mt-12 first:mt-0">Cuts &amp; Finishing</h3>
+<div class="space-y-0">
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4" id="service-precision-cut">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Precision Cut &amp; Finish</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Artisanal shaping | 60 minutes</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary">&pound;85</span>
+<button aria-label="Add Precision Cut and Finish to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Precision Cut &amp; Finish" data-open-booking="" type="button">add</button>
+</div>
+</div>
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Kids Cut</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Under 12 | 30 minutes</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary">&pound;35</span>
+<button aria-label="Add Kids Cut to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Kids Cut" data-open-booking="" type="button">add</button>
+</div>
+</div>
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Blow Dry &amp; Style</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Finishing only | 40 minutes</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary">&pound;40</span>
+<button aria-label="Add Blow Dry and Style to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Blow Dry &amp; Style" data-open-booking="" type="button">add</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="reveal-up">
+<h3 class="font-label-md text-label-md uppercase tracking-widest text-secondary mb-4 mt-16">Colour &amp; Gloss</h3>
+<div class="space-y-0">
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4" id="service-tonal-gloss">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Tonal Glossing</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Custom pigmentation | Bespoke</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary text-right">from &pound;120</span>
+<button aria-label="Add Tonal Glossing to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Tonal Glossing" data-open-booking="" type="button">add</button>
+</div>
+</div>
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Balayage</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Hand-painted highlights | Bespoke</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary text-right">from &pound;160</span>
+<button aria-label="Add Balayage to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Balayage" data-open-booking="" type="button">add</button>
+</div>
+</div>
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Root Touch-Up</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Single process colour | 90 minutes</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary">&pound;70</span>
+<button aria-label="Add Root Touch-Up to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Root Touch-Up" data-open-booking="" type="button">add</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="reveal-up">
+<h3 class="font-label-md text-label-md uppercase tracking-widest text-secondary mb-4 mt-16">Extensions &amp; Treatments</h3>
+<div class="space-y-0">
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4" id="service-extensions">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Tape-In Extensions</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Full head | Consultation required</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary text-right">from &pound;350</span>
+<button aria-label="Add Tape-In Extensions to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Tape-In Extensions" data-open-booking="" type="button">add</button>
+</div>
+</div>
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4" id="service-scalp-therapy">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Tranquility Scalp Therapy</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Holistic ritual | 45 minutes</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary">&pound;65</span>
+<button aria-label="Add Tranquility Scalp Therapy to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Tranquility Scalp Therapy" data-open-booking="" type="button">add</button>
+</div>
+</div>
+<div class="service-item group py-8 border-b border-primary/5 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors px-4 -mx-4">
+<div class="mb-4 md:mb-0">
+<h4 class="font-headline-sm text-primary mb-1">Deep Conditioning Ritual</h4>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">Add-on or standalone | 30 minutes</p>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-lg text-primary">&pound;30</span>
+<button aria-label="Add Deep Conditioning Ritual to booking request" class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors p-2 rounded-full" data-service="Deep Conditioning Ritual" data-open-booking="" type="button">add</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="mt-16 text-center reveal-up">
+<button class="inline-block border-b border-primary/30 pb-2 font-label-md text-label-md uppercase tracking-widest text-primary hover:border-primary transition-all" data-open-booking="" type="button">
+                        Not Sure What You Need? Book a Consultation
+                    </button>
+</div>
+</div>
+</section>
+
+<!-- Quote -->
+<section class="py-24 md:py-32 bg-primary text-on-primary">
+<div class="max-w-3xl mx-auto px-6 text-center reveal-up">
+<span aria-hidden="true" class="material-symbols-outlined text-5xl mb-8 opacity-20">format_quote</span>
+<p class="font-headline-md italic leading-relaxed mb-12">
+                    "Luxury is not about excess, it is about the absence of noise and the presence of pure intention."
+                </p>
+<div class="flex items-center justify-center gap-4">
+<div aria-hidden="true" class="w-8 h-px bg-on-primary/30"></div>
+<cite class="font-label-md uppercase tracking-[0.4em] text-on-primary/70 not-italic">The Creative Director</cite>
+<div aria-hidden="true" class="w-8 h-px bg-on-primary/30"></div>
+</div>
+</div>
+</section>
+
+<!-- Booking / Contact -->
+<section class="py-24 md:py-32 bg-white" id="booking">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="text-center mb-16 reveal-up">
+<h2 class="font-display-lg-mobile text-3xl md:text-5xl text-primary uppercase tracking-tight mb-4">Book Your Visit</h2>
+<div aria-hidden="true" class="w-24 h-px bg-secondary mx-auto opacity-30"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+<!-- Salon info -->
+<div class="reveal-up">
+<dl class="space-y-8 mb-10">
+<div class="flex gap-4">
+<dt><span aria-hidden="true" class="material-symbols-outlined text-primary/60">location_on</span></dt>
+<dd>
+<p class="font-label-md text-label-md uppercase tracking-widest text-primary mb-1">Address</p>
+<p class="font-body-md text-on-surface-variant">24 Grange Road, West Kirby<br/>Wirral, CH48 4EF</p>
+</dd>
+</div>
+<div class="flex gap-4">
+<dt><span aria-hidden="true" class="material-symbols-outlined text-primary/60">call</span></dt>
+<dd>
+<p class="font-label-md text-label-md uppercase tracking-widest text-primary mb-1">Phone</p>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="tel:+441511234567">0151 123 4567</a>
+</dd>
+</div>
+<div class="flex gap-4">
+<dt><span aria-hidden="true" class="material-symbols-outlined text-primary/60">mail</span></dt>
+<dd>
+<p class="font-label-md text-label-md uppercase tracking-widest text-primary mb-1">Email</p>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="mailto:hello@wirralhairdressers.co.uk">hello@wirralhairdressers.co.uk</a>
+</dd>
+</div>
+<div class="flex gap-4">
+<dt><span aria-hidden="true" class="material-symbols-outlined text-primary/60">schedule</span></dt>
+<dd>
+<p class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2">Opening Hours</p>
+<table class="font-body-md text-on-surface-variant w-full max-w-xs">
+<tbody>
+<tr><td class="py-0.5 pr-6">Monday</td><td class="py-0.5 text-right">Closed</td></tr>
+<tr><td class="py-0.5 pr-6">Tuesday &ndash; Friday</td><td class="py-0.5 text-right">9:00 &ndash; 18:00</td></tr>
+<tr><td class="py-0.5 pr-6">Saturday</td><td class="py-0.5 text-right">9:00 &ndash; 17:00</td></tr>
+<tr><td class="py-0.5 pr-6">Sunday</td><td class="py-0.5 text-right">Closed</td></tr>
+</tbody>
+</table>
+</dd>
+</div>
+</dl>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-sm border border-primary/10">
+<iframe class="w-full h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=West+Kirby,+Wirral&output=embed" title="Map showing the West Kirby, Wirral area near the salon"></iframe>
+</div>
+</div>
+
+<!-- Booking form -->
+<div class="reveal-up bg-surface-container-low p-6 sm:p-10 rounded-sm" style="transition-delay: 150ms;">
+<h3 class="font-headline-sm text-primary mb-2">Request an Appointment</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Fill this in and it opens a pre-filled email to send us &mdash; we'll confirm your time within 24 hours. Prefer to talk it through? <a class="text-primary underline hover:no-underline" href="tel:+441511234567">Call us</a> instead.</p>
+<form id="inline-booking-form" novalidate="">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="inline-name">Full name <span aria-hidden="true" class="text-error">*</span></label>
+<input autocomplete="name" class="w-full border border-outline bg-white px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="inline-name" name="name" required="" type="text"/>
+<p class="field-error text-error text-xs mt-1">Please enter your name.</p>
+</div>
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="inline-email">Email <span aria-hidden="true" class="text-error">*</span></label>
+<input autocomplete="email" class="w-full border border-outline bg-white px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="inline-email" name="email" required="" type="email"/>
+<p class="field-error text-error text-xs mt-1">Please enter a valid email.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="inline-phone">Phone <span aria-hidden="true" class="text-error">*</span></label>
+<input autocomplete="tel" class="w-full border border-outline bg-white px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="inline-phone" inputmode="tel" name="phone" required="" type="tel"/>
+<p class="field-error text-error text-xs mt-1">Please enter a phone number.</p>
+</div>
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="inline-service">Service <span aria-hidden="true" class="text-error">*</span></label>
+<select class="w-full border border-outline bg-white px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="inline-service" name="service" required="">
+<option value="">Select a service&hellip;</option>
+<option>Precision Cut &amp; Finish</option>
+<option>Kids Cut</option>
+<option>Blow Dry &amp; Style</option>
+<option>Tonal Glossing</option>
+<option>Balayage</option>
+<option>Root Touch-Up</option>
+<option>Tape-In Extensions</option>
+<option>Tranquility Scalp Therapy</option>
+<option>Deep Conditioning Ritual</option>
+<option>Not sure / consultation</option>
+</select>
+<p class="field-error text-error text-xs mt-1">Please choose a service.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="inline-date">Preferred date</label>
+<input class="w-full border border-outline bg-white px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="inline-date" name="date" type="date"/>
+</div>
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="inline-time">Preferred time</label>
+<select class="w-full border border-outline bg-white px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="inline-time" name="time">
+<option value="">No preference</option>
+<option>Morning (9&ndash;12)</option>
+<option>Afternoon (12&ndash;3)</option>
+<option>Late afternoon (3&ndash;6)</option>
+</select>
+</div>
+</div>
+<div class="mb-8">
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="inline-message">Notes</label>
+<textarea class="w-full border border-outline bg-white px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="inline-message" name="message" rows="3"></textarea>
+</div>
+<div aria-live="polite" class="mb-6 text-sm" id="inline-form-status" role="status"></div>
+<button class="w-full sm:w-auto border border-primary bg-primary text-on-primary px-10 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-transparent hover:text-primary transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed" type="submit">
+                            Send Booking Request
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<!-- Reviews -->
+<section class="py-24 md:py-32 bg-[#f2ede8] overflow-hidden" id="reviews">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="flex flex-col sm:flex-row justify-between items-center gap-6 mb-16">
+<div class="text-center sm:text-left reveal-up">
+<h2 class="font-display-lg-mobile text-3xl md:text-5xl text-primary uppercase tracking-tight mb-4">Client Reflections</h2>
+<div aria-hidden="true" class="w-24 h-px bg-secondary opacity-30 mx-auto sm:mx-0"></div>
+</div>
+<div class="flex gap-3 reveal-up">
+<button aria-controls="reviews-track" aria-label="Previous reviews" class="w-11 h-11 flex items-center justify-center border border-primary/20 rounded-full text-primary hover:bg-primary hover:text-on-primary transition-colors" id="reviews-prev" type="button">
+<span aria-hidden="true" class="material-symbols-outlined">arrow_back</span>
+</button>
+<button aria-controls="reviews-track" aria-label="Next reviews" class="w-11 h-11 flex items-center justify-center border border-primary/20 rounded-full text-primary hover:bg-primary hover:text-on-primary transition-colors" id="reviews-next" type="button">
+<span aria-hidden="true" class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div aria-label="Client reviews" class="flex gap-6 overflow-x-auto pb-12 snap-x snap-mandatory" id="reviews-track" role="region" tabindex="0">
+<!-- Review 1 -->
+<article class="min-w-[300px] md:min-w-[400px] snap-center bg-white p-8 md:p-12 rounded-sm shadow-sm flex flex-col justify-between">
+<div>
+<div aria-label="Rated 5 out of 5 stars" class="flex gap-1 text-secondary mb-6" role="img">
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="font-headline-sm italic text-primary mb-8 leading-relaxed">"The most relaxing experience I've had in a salon. The attention to detail is unmatched."</p>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="font-label-md text-primary uppercase tracking-widest">Eleanor Vance</p>
+<p class="text-[10px] uppercase tracking-widest text-secondary mt-1">Verified Google Review</p>
+</div>
+<span aria-hidden="true" class="material-symbols-outlined opacity-20">google</span>
+</div>
+</article>
+<!-- Review 2 -->
+<article class="min-w-[300px] md:min-w-[400px] snap-center bg-white p-8 md:p-12 rounded-sm shadow-sm flex flex-col justify-between">
+<div>
+<div aria-label="Rated 5 out of 5 stars" class="flex gap-1 text-secondary mb-6" role="img">
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="font-headline-sm italic text-primary mb-8 leading-relaxed">"A true sanctuary. My hair has never looked or felt better. The tonal shift was exactly what I needed."</p>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="font-label-md text-primary uppercase tracking-widest">Julian Thorne</p>
+<p class="text-[10px] uppercase tracking-widest text-secondary mt-1">Verified Google Review</p>
+</div>
+<span aria-hidden="true" class="material-symbols-outlined opacity-20">google</span>
+</div>
+</article>
+<!-- Review 3 -->
+<article class="min-w-[300px] md:min-w-[400px] snap-center bg-white p-8 md:p-12 rounded-sm shadow-sm flex flex-col justify-between">
+<div>
+<div aria-label="Rated 5 out of 5 stars" class="flex gap-1 text-secondary mb-6" role="img">
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="font-headline-sm italic text-primary mb-8 leading-relaxed">"Bespoke craftsmanship at its finest. The scalp therapy ritual is a must-try for anyone seeking peace."</p>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="font-label-md text-primary uppercase tracking-widest">Sophia Chen</p>
+<p class="text-[10px] uppercase tracking-widest text-secondary mt-1">Verified Google Review</p>
+</div>
+<span aria-hidden="true" class="material-symbols-outlined opacity-20">google</span>
+</div>
+</article>
+<!-- Review 4 -->
+<article class="min-w-[300px] md:min-w-[400px] snap-center bg-white p-8 md:p-12 rounded-sm shadow-sm flex flex-col justify-between">
+<div>
+<div aria-label="Rated 5 out of 5 stars" class="flex gap-1 text-secondary mb-6" role="img">
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+<span aria-hidden="true" class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="font-headline-sm italic text-primary mb-8 leading-relaxed">"The atmosphere is pure luxury without the noise. I left feeling completely renewed."</p>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="font-label-md text-primary uppercase tracking-widest">Marcus Aurelius</p>
+<p class="text-[10px] uppercase tracking-widest text-secondary mt-1">Verified Google Review</p>
+</div>
+<span aria-hidden="true" class="material-symbols-outlined opacity-20">google</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<footer class="bg-surface-container-low py-24 border-t border-primary/5">
+<div class="max-w-[1200px] mx-auto px-6 text-center">
+<div class="font-label-md text-label-md uppercase tracking-[0.5em] text-primary mb-16">
+                Wirral Hairdressers
+            </div>
+<nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-12 gap-y-6 mb-16">
+<a class="font-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#services">Services</a>
+<a class="font-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#booking">Booking</a>
+<a class="font-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="https://instagram.com" rel="noopener noreferrer" target="_blank">Instagram</a>
+<a class="font-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="tel:+441511234567">Call Us</a>
+</nav>
+<div class="text-[10px] uppercase tracking-[0.2em] text-on-surface-variant opacity-60">
+                &copy; 2026 Wirral Hairdressers. Precision &amp; Tranquility. <br/>
+                All Rights Reserved.
+            </div>
+</div>
+</footer>
+
+<!-- Booking Modal -->
+<div class="fixed inset-0 bg-primary/50 z-[60] flex items-center justify-center p-4" id="booking-modal-backdrop">
+<div aria-labelledby="booking-modal-title" aria-modal="true" class="bg-white w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-sm shadow-2xl relative" id="booking-modal" role="dialog">
+<div class="sticky top-0 bg-white flex justify-between items-center px-6 sm:px-8 pt-6 sm:pt-8 pb-4 border-b border-primary/5">
+<h2 class="font-headline-sm text-primary" id="booking-modal-title">Request an Appointment</h2>
+<button aria-label="Close booking form" class="text-primary p-2 -mr-2 rounded-full" id="booking-modal-close" type="button">
+<span aria-hidden="true" class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="px-6 sm:px-8 py-6">
+<p class="font-body-md text-on-surface-variant mb-6" id="booking-modal-offer"></p>
+<form id="modal-booking-form" novalidate="">
+<div class="mb-5">
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="modal-name">Full name <span aria-hidden="true" class="text-error">*</span></label>
+<input autocomplete="name" class="w-full border border-outline px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="modal-name" name="name" required="" type="text"/>
+<p class="field-error text-error text-xs mt-1">Please enter your name.</p>
+</div>
+<div class="mb-5">
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="modal-email">Email <span aria-hidden="true" class="text-error">*</span></label>
+<input autocomplete="email" class="w-full border border-outline px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="modal-email" name="email" required="" type="email"/>
+<p class="field-error text-error text-xs mt-1">Please enter a valid email.</p>
+</div>
+<div class="mb-5">
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="modal-phone">Phone <span aria-hidden="true" class="text-error">*</span></label>
+<input autocomplete="tel" class="w-full border border-outline px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="modal-phone" inputmode="tel" name="phone" required="" type="tel"/>
+<p class="field-error text-error text-xs mt-1">Please enter a phone number.</p>
+</div>
+<div class="mb-5">
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="modal-service">Service <span aria-hidden="true" class="text-error">*</span></label>
+<select class="w-full border border-outline px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="modal-service" name="service" required="">
+<option value="">Select a service&hellip;</option>
+<option>Precision Cut &amp; Finish</option>
+<option>Kids Cut</option>
+<option>Blow Dry &amp; Style</option>
+<option>Tonal Glossing</option>
+<option>Balayage</option>
+<option>Root Touch-Up</option>
+<option>Tape-In Extensions</option>
+<option>Tranquility Scalp Therapy</option>
+<option>Deep Conditioning Ritual</option>
+<option>Not sure / consultation</option>
+</select>
+<p class="field-error text-error text-xs mt-1">Please choose a service.</p>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-5">
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="modal-date">Preferred date</label>
+<input class="w-full border border-outline px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="modal-date" name="date" type="date"/>
+</div>
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="modal-time">Preferred time</label>
+<select class="w-full border border-outline px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="modal-time" name="time">
+<option value="">No preference</option>
+<option>Morning (9&ndash;12)</option>
+<option>Afternoon (12&ndash;3)</option>
+<option>Late afternoon (3&ndash;6)</option>
+</select>
+</div>
+</div>
+<div class="mb-6">
+<label class="block font-label-sm uppercase tracking-widest text-primary mb-2" for="modal-message">Notes</label>
+<textarea class="w-full border border-outline px-4 py-3 font-body-md text-on-surface focus:outline-none focus:border-primary rounded-sm" id="modal-message" name="message" rows="3"></textarea>
+</div>
+<div aria-live="polite" class="mb-6 text-sm" id="modal-form-status" role="status"></div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex-1 border border-primary bg-primary text-on-primary px-8 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-transparent hover:text-primary transition-all duration-300" type="submit">
+                            Send Booking Request
+                        </button>
+<a class="flex-1 text-center border border-primary/20 px-8 py-4 font-label-md text-label-md uppercase tracking-widest text-primary hover:border-primary transition-all duration-300" href="tel:+441511234567">
+                            Call Instead
+                        </a>
+</div>
+</form>
+</div>
+</div>
+</div>
+
+<script>
+        (function () {
+            'use strict';
+            var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            /* Reveal on scroll */
+            var revealEls = document.querySelectorAll('.reveal-up');
+            if (prefersReducedMotion) {
+                revealEls.forEach(function (el) { el.classList.add('active'); });
+            } else {
+                var observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('active');
+                        }
+                    });
+                }, { threshold: 0.1 });
+                revealEls.forEach(function (el) { observer.observe(el); });
+            }
+
+            /* Header scroll effect */
+            var header = document.getElementById('top-app-bar');
+            function updateHeader() {
+                if (window.scrollY > 80) {
+                    header.classList.add('bg-white/90', 'backdrop-blur-xl', 'shadow-sm', 'h-16');
+                    header.classList.remove('bg-transparent', 'h-20');
+                } else {
+                    header.classList.remove('bg-white/90', 'backdrop-blur-xl', 'shadow-sm', 'h-16');
+                    header.classList.add('bg-transparent', 'h-20');
+                }
+            }
+            window.addEventListener('scroll', updateHeader, { passive: true });
+            updateHeader();
+
+            /* Mobile nav drawer */
+            var menuToggle = document.getElementById('mobile-menu-toggle');
+            var menuClose = document.getElementById('mobile-menu-close');
+            var mobileNav = document.getElementById('mobile-nav');
+            var mobileOverlay = document.getElementById('mobile-nav-overlay');
+            var mobileLinks = mobileNav.querySelectorAll('a, button');
+
+            function openMobileNav() {
+                mobileNav.classList.add('open');
+                mobileOverlay.classList.add('open');
+                document.body.classList.add('nav-open');
+                menuToggle.setAttribute('aria-expanded', 'true');
+                var firstLink = mobileNav.querySelector('a, button');
+                if (firstLink) firstLink.focus();
+            }
+            function closeMobileNav() {
+                mobileNav.classList.remove('open');
+                mobileOverlay.classList.remove('open');
+                document.body.classList.remove('nav-open');
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.focus();
+            }
+            menuToggle.addEventListener('click', function () {
+                if (mobileNav.classList.contains('open')) { closeMobileNav(); } else { openMobileNav(); }
+            });
+            menuClose.addEventListener('click', closeMobileNav);
+            mobileOverlay.addEventListener('click', closeMobileNav);
+            document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+                link.addEventListener('click', closeMobileNav);
+            });
+            mobileNav.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') { closeMobileNav(); return; }
+                if (e.key === 'Tab') {
+                    var focusable = Array.prototype.slice.call(mobileLinks);
+                    var first = focusable[0];
+                    var last = focusable[focusable.length - 1];
+                    if (e.shiftKey && document.activeElement === first) {
+                        e.preventDefault(); last.focus();
+                    } else if (!e.shiftKey && document.activeElement === last) {
+                        e.preventDefault(); first.focus();
+                    }
+                }
+            });
+
+            /* Booking modal */
+            var modalBackdrop = document.getElementById('booking-modal-backdrop');
+            var modal = document.getElementById('booking-modal');
+            var modalClose = document.getElementById('booking-modal-close');
+            var modalOfferText = document.getElementById('booking-modal-offer');
+            var lastFocusedEl = null;
+
+            function openBookingModal(trigger) {
+                lastFocusedEl = trigger || document.activeElement;
+                var service = trigger && trigger.getAttribute('data-service');
+                var offer = trigger && trigger.getAttribute('data-offer');
+                var serviceField = document.getElementById('modal-service');
+                if (service) {
+                    Array.prototype.forEach.call(serviceField.options, function (opt) {
+                        if (opt.text === service) { serviceField.value = service; }
+                    });
+                }
+                if (offer) {
+                    modalOfferText.textContent = 'Offer: ' + offer;
+                    document.getElementById('modal-message').value = 'Please apply the offer: ' + offer;
+                } else {
+                    modalOfferText.textContent = '';
+                }
+                modalBackdrop.classList.add('open');
+                document.body.classList.add('modal-open');
+                setTimeout(function () {
+                    var nameField = document.getElementById('modal-name');
+                    if (nameField) nameField.focus();
+                }, 50);
+            }
+            function closeBookingModal() {
+                modalBackdrop.classList.remove('open');
+                document.body.classList.remove('modal-open');
+                if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') { lastFocusedEl.focus(); }
+            }
+            document.querySelectorAll('[data-open-booking]').forEach(function (btn) {
+                btn.addEventListener('click', function () { openBookingModal(btn); });
+            });
+            modalClose.addEventListener('click', closeBookingModal);
+            modalBackdrop.addEventListener('click', function (e) {
+                if (e.target === modalBackdrop) { closeBookingModal(); }
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && modalBackdrop.classList.contains('open')) { closeBookingModal(); }
+            });
+            modal.addEventListener('keydown', function (e) {
+                if (e.key !== 'Tab') return;
+                var focusable = modal.querySelectorAll('a, button, input, select, textarea');
+                var first = focusable[0];
+                var last = focusable[focusable.length - 1];
+                if (e.shiftKey && document.activeElement === first) {
+                    e.preventDefault(); last.focus();
+                } else if (!e.shiftKey && document.activeElement === last) {
+                    e.preventDefault(); first.focus();
+                }
+            });
+
+            /* Shared booking form handling (works for both the inline form and the modal form) */
+            function wireBookingForm(formId, statusId) {
+                var form = document.getElementById(formId);
+                if (!form) return;
+                var status = document.getElementById(statusId);
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    var valid = true;
+                    var firstInvalid = null;
+                    form.querySelectorAll('[required]').forEach(function (field) {
+                        var wrapper = field.closest('div');
+                        var isEmail = field.type === 'email';
+                        var value = field.value.trim();
+                        var ok = value !== '' && (!isEmail || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value));
+                        if (!ok) {
+                            valid = false;
+                            if (wrapper) wrapper.classList.add('field-invalid');
+                            if (!firstInvalid) firstInvalid = field;
+                        } else if (wrapper) {
+                            wrapper.classList.remove('field-invalid');
+                        }
+                    });
+                    if (!valid) {
+                        status.textContent = 'Please fill in the required fields highlighted below.';
+                        status.className = 'mb-6 text-sm text-error';
+                        if (firstInvalid) firstInvalid.focus();
+                        return;
+                    }
+                    var submitBtn = form.querySelector('button[type="submit"]');
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = 'Preparing your email…';
+                    var data = new FormData(form);
+                    var lines = [
+                        'New booking request from the website:',
+                        '',
+                        'Name: ' + data.get('name'),
+                        'Email: ' + data.get('email'),
+                        'Phone: ' + data.get('phone'),
+                        'Service: ' + data.get('service'),
+                        'Preferred date: ' + (data.get('date') || 'No preference'),
+                        'Preferred time: ' + (data.get('time') || 'No preference'),
+                        'Notes: ' + (data.get('message') || '-')
+                    ];
+                    var subject = encodeURIComponent('Booking Request: ' + data.get('service'));
+                    var body = encodeURIComponent(lines.join('\n'));
+                    var mailto = 'mailto:hello@wirralhairdressers.co.uk?subject=' + subject + '&body=' + body;
+                    setTimeout(function () {
+                        window.location.href = mailto;
+                        status.textContent = 'Your email app should now be open with your request pre-filled — just hit send. If nothing opened, call us on 0151 123 4567.';
+                        status.className = 'mb-6 text-sm text-secondary';
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = 'Send Booking Request';
+                    }, 500);
+                });
+            }
+            wireBookingForm('inline-booking-form', 'inline-form-status');
+            wireBookingForm('modal-booking-form', 'modal-form-status');
+
+            /* Reviews carousel controls */
+            var track = document.getElementById('reviews-track');
+            var prevBtn = document.getElementById('reviews-prev');
+            var nextBtn = document.getElementById('reviews-next');
+            function scrollReviews(direction) {
+                var card = track.querySelector('article');
+                var amount = card ? card.getBoundingClientRect().width + 24 : 320;
+                track.scrollBy({ left: direction * amount, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+            }
+            prevBtn.addEventListener('click', function () { scrollReviews(-1); });
+            nextBtn.addEventListener('click', function () { scrollReviews(1); });
+        })();
+    </script>
+</body>
+</html>
